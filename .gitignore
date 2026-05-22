@@ -1,0 +1,23 @@
+# 用户自己的文章工作流产物 — 不应推到 starter kit 仓库
+editing/
+trash/
+promotion.md
+xhs.md
+plan.md
+progress.md
+decision.md
+bug.md
+handoff.md
+.baoyu-skills/
+
+# 本地 secret / 临时文件
+.env
+.DS_Store
+node_modules/
+.claude/skills/*/node_modules/
+.agents/skills/*/node_modules/
+
+# baoyu skills 由 ./scripts/install-skills.sh 安装到用户全局/项目，不入库
+# （humanizer-zh 例外，已随仓库提交）
+.claude/skills/baoyu-*/
+.agents/skills/baoyu-*/
